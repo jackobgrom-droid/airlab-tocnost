@@ -1,0 +1,33 @@
+{
+ "updated": "2026-12-30T22:37Z",
+ "models": {
+  "best_match": "Open-Meteo (privzeto)",
+  "ecmwf_ifs": "ECMWF IFS 9 km",
+  "icon_seamless": "DWD ICON",
+  "geosphere": "GeoSphere 1 km"
+ },
+ "places": {
+  "ljubljana": {
+   "name": "Ljubljana",
+   "station": "Ljubljana Bežigrad"
+  },
+  "bohinj": {
+   "name": "Bohinjska Bistrica",
+   "station": "Bohinjska Češnjica"
+  },
+  "ajdovscina": {
+   "name": "Ajdovščina",
+   "station": "Ajdovščina - Dolenje"
+  },
+  "nova-gorica": {
+   "name": "Nova Gorica",
+   "station": "Nova Gorica"
+  },
+  "cormons": {
+   "name": "Cormons",
+   "station": "Capriva del Friuli"
+  }
+ },
+ "scores": [],
+ "latest": []
+}
