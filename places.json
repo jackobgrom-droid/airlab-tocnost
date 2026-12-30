@@ -1,0 +1,7 @@
+[
+  {"id": "ljubljana", "name": "Ljubljana", "lat": 46.0655, "lon": 14.5124, "elev": 299, "obs": {"src": "arso", "id": "LJUBL-ANA_BEZIGRAD", "name": "Ljubljana Bežigrad"}},
+  {"id": "bohinj", "name": "Bohinjska Bistrica", "lat": 46.2942, "lon": 13.9422, "elev": 596, "obs": {"src": "arso", "id": "BOHIN-CES", "name": "Bohinjska Češnjica"}},
+  {"id": "ajdovscina", "name": "Ajdovščina", "lat": 45.8662, "lon": 13.9013, "elev": 83, "obs": {"src": "arso", "id": "AJDOV-INA_DOLENJE", "name": "Ajdovščina - Dolenje"}},
+  {"id": "nova-gorica", "name": "Nova Gorica", "lat": 45.9556, "lon": 13.6524, "elev": 113, "obs": {"src": "arso", "id": "NOVA-GOR", "name": "Nova Gorica"}},
+  {"id": "cormons", "name": "Cormons", "lat": 45.9400, "lon": 13.5120, "elev": 85, "obs": {"src": "osmer", "id": "Capriva del Friuli", "name": "Capriva del Friuli"}}
+]
