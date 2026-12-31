@@ -13,7 +13,7 @@ import csv, datetime as dt, html, json, os, re, sys, urllib.request, zoneinfo
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 TZ = zoneinfo.ZoneInfo("Europe/Ljubljana")
-FC_HOUR_UTC = 5
+FC_HOUR_LOCAL = 6
 UA = {"User-Agent": "AirLab-verification/1.0 (personal, github.com/jackobgrom-droid/airlab-tocnost)"}
 MODELS = ["best_match", "ecmwf_ifs", "icon_seamless"]   # Open-Meteo; GeoSphere 1 km is fetched directly
 NAMES = {"best_match": "Open-Meteo (privzeto)", "ecmwf_ifs": "ECMWF IFS 9 km", "icon_seamless": "DWD ICON", "geosphere": "GeoSphere 1 km"}
@@ -268,7 +268,7 @@ if __name__ == "__main__":
     what = sys.argv[1:] or ["obs", "fc", "score"]
     if "obs" in what:
         obs(places, now)
-    if "fc" in what and (now.hour >= FC_HOUR_UTC or "force" in what):
+    if "fc" in what and (now.astimezone(TZ).hour >= FC_HOUR_LOCAL or "force" in what):   # once per local day, after 6:00
         forecasts(places, now)
     if "score" in what:
         score(places, now)
