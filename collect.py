@@ -3,7 +3,7 @@
 
 Runs every hour from GitHub Actions:
   * obs:   saves the latest station measurement for every place (ARSO, OSMER) to data/obs-YYYY-MM.csv
-  * fc:    once a day (first run at or after FC_HOUR_UTC) saves each model's daily forecast for the next 3 days
+  * fc:    once a day (first run at or after 6:00 local time) saves each model's daily forecast for the next 3 days
   * score: compares forecasts with the measured days and writes results.json
 
 Only the standard library is used, so the workflow needs no installs.
